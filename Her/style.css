@@ -1,0 +1,101 @@
+body {
+    background-color: #380505;
+    color: #ffd1d9;
+    text-align: center;
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+h1 {
+    font-family: 'Mrs Saint Delafield', cursive;
+    font-size: 150px;
+    font-weight: 400;
+    margin-bottom: 5px;
+}
+
+p {
+    font-family: Georgia, serif;
+    font-size: 16px;
+    margin-top: 0;
+    margin-bottom: 30px;
+}
+.typing {
+    font-family: monospace;
+    white-space: nowrap;
+    overflow: hidden;
+    width: 0;
+
+    animation: typing 3s steps(37) forwards,
+               blink 0.7s infinite;
+}
+
+@keyframes typing {
+    from {
+        width: 0;
+    }
+    to {
+        width: 37ch;
+    }
+}
+
+@keyframes blink {
+    50% {
+        border-color: transparent;
+    }
+}
+.open-btn {
+    text-decoration: none;
+    background-color: transparent;
+    color: #ffd1d9;
+    border: 1px solid #ffd1d9;
+    border-radius: 30px;
+    font-size: 16px;
+    font-family: Georgia, serif;
+    margin-top: 10px;
+    cursor: pointer;
+    transition: 0.3s;    width: fit-content;
+    align-self: center;
+    padding: 10px 40px;
+    margin-top: 30px;
+}
+.open-btn:hover,
+.open-btn:visited,
+.open-btn:active {
+    text-decoration: none;
+}
+.open-btn:hover {
+    background-color: #ffd1d9;
+    color: #650e19;
+    transform: scale(1.05);
+}
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+    color: #d39ba5;
+    font-size: 12px;
+    padding: 15px;
+    margin-top: 0;
+}
+
+footer hr {
+    width: 60%;
+    border: none;
+    border-top: 1px solid #70303c;
+}
+
+footer p {
+    font-size: 12px;
+    margin: 3px 0;
+}
